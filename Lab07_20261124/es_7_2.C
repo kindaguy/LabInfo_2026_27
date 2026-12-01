@@ -25,7 +25,7 @@ int main(){
     }
     cout << endl;
 
-    v = resize(v, size, used, 10);
+    v = resize(v, size, used, 3);
 
     cout << endl << "Array dopo il resize: " << endl;
     for(int i = 0; i < used; i++){
@@ -39,12 +39,17 @@ int main(){
 
 }
 
+/*
+T *resize(T *v, int & size, int & used,int newSize)
+*/
 int *resize(int v[], int& size, int& used, int newSize){
-    
+    //T
     int *newArray = NULL;
+    
     int newUsed;
 
     //Punto 1
+    //newArray = new T[newSize];
     newArray = new int[newSize];
     if(newArray == NULL){
         cout << endl << "Errore nell'allocazione del nuovo array!" << endl;
