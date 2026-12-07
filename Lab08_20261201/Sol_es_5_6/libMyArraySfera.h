@@ -1,22 +1,23 @@
 #include <iostream>
 #include <fstream>
+#include "libSfera.h"
 
 
 using namespace std;
 
 
-//Definisco il tipo di dato sfera
-struct sfera{
-    float diam;
-    char col;
-};
+// //Definisco il tipo di dato sfera
+// struct sfera{
+//     float diam;
+//     char col;
+// };
 
 
-//Funzioni sfera
-void setSfera(sfera &s, float d, char c);
+// //Funzioni sfera
+// void setSfera(sfera &s, float d, char c);
 
 
-void printSfera(sfera s);
+// void printSfera(sfera s);
 
 
 //Definisco il tipo di dato myArraySfera
