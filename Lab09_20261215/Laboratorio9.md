@@ -1,4 +1,4 @@
-# Laboratorio 10: Simulazione esperimento, stima Monte Carlo di $\pi$.
+# Laboratorio 9: Simulazione esperimento, stima Monte Carlo di $\pi$.
 
 
 ## Intro
