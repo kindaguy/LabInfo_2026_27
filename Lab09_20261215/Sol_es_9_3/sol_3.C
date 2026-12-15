@@ -17,7 +17,7 @@ int main(){
     double med;
     double flutt;
     srand(time(NULL));
-    prova = misuraPi(10000,1000,med,flutt);
+    prova = misuraPi(100,1000,med,flutt);
     cout << endl <<"Stima: "<< prova << endl;
     cout << endl <<"Deviazione standard: " << flutt << endl;
 
@@ -48,12 +48,14 @@ double misuraPi(int nrilevazioni, int npoints, double &av, double &stdDev){
         accu +=  appo;
         accu2 += appo*appo;
     }
-
+    //Quanto segue determina la media e stima la deviazione standard delle singole rilevazioni.
     av = accu/nrilevazioni;
     //Debug:
     cout <<"accu2: " << accu2<< endl;
     cout << "accu*accu: " << accu * accu << endl;
     stdDev =  sqrt((accu2-accu*accu/nrilevazioni)/nrilevazioni);
+    //Se invece volessimo stimare la deviazione standard della media, dovrei dividere per nrilevazioni-1 e poi dividere per sqrt(nrilevazioni)
+    //stdDev =  sqrt((accu2-accu*accu/nrilevazioni)/(nrilevazioni-1))/sqrt(nrilevazioni);
 
     return accu/nrilevazioni;
 }
