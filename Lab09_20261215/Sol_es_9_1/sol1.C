@@ -29,13 +29,13 @@ int main(){
 
     f_out.open("rilevazioni.dat"); //Apro il file in scrittura
     if (!f_out.is_open()) {
-        cerr << "Errore nell'apertura del file!" << endl;
+        cout << "Errore nell'apertura del file!" << endl;
         return -1; // Esco con un codice di errore
     }
 
-    f_out << "rilevazioni.dat" << endl; //Intestazione del file
+    f_out << "#rilevazioni.dat" << endl; //Intestazione del file
     //Qui uso setw(18) per allineare le colonne a destra (right). 
-    f_out << right << setw(18) << "tempo" << setw(18) << "posizione" << endl; //Intestazione delle colonne
+    f_out << right << setw(18) << "#tempo" << setw(18) << "posizione" << endl; //Intestazione delle colonne
 
     //Imposto la precisione dei numeri in output a 4 cifre decimali (per esempio, 1.2345). Il solo uso di precision(4) non è sufficiente, perché senza fixed, la precisione si riferisce al numero totale di cifre significative, non al numero di cifre decimali. Quindi, per esempio, 123.456789 con precision(4) diventerebbe 123.5, mentre con fixed e precision(4) diventerebbe 123.4568.
 

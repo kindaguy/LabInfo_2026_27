@@ -1,5 +1,5 @@
-rilevazioni.dat
-             tempo         posizione
+#rilevazioni.dat
+            #tempo         posizione
             0.0000            1.8571
             0.5000            2.6553
             1.0000            4.4435
